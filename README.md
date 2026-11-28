@@ -7,6 +7,8 @@
 - Carolina Pérez Juvier
 - Dora Leonor Rodríguez Galpert
 
+### Nota: 5
+
 ### Descripción
 
 Servidor concurrente TCP en C que escucha en el puerto `6666`. Cada conexión es atendida por un proceso hijo creado con `fork()`. El hijo consulta la base de datos empaquetada en `libmonitor.a` y devuelve la información del episodio solicitado.
